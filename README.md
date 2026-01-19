@@ -1,1 +1,1 @@
-Prototip frontend-a aplikacije
+Prototip frontend-a aplikacije Mini influencer
